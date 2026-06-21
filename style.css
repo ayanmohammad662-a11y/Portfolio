@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px;
+    background: #01024c;
+}
+
+.logo {
+    font-size: 30px;
+    color: #fff;
+    font-weight: 700;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.navbar a {
+    font-size: 20px;
+    color: #fff;
+    margin-left: 30px;
+    padding: 5px 10px;
+    font-weight: 700
+}
+
+#menu-bar {
+    font-size: 25px;
+    color: #f6f0f0;
+    cursor: pointer;
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.home-img img {
+    width: 250px;
+    margin-left: 60px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #0a0000;
+    transition: 0.5s ease;
+}
+
+.home-img img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #090000;
+}
+
+.home-content {
+    margin-left: 60px;
+}
+
+.home-content h3 {
+    font-size: 40px;
+
+}
+
+span {
+    color: #1b1d8d;
+}
+
+.home-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.home-content p {
+    font-size: 30px;
+}
+
+.social-media a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    color: #090000;
+    font-size: 25px;
+    margin: 10px 30px 10px 0;
+}
+
+.social-media a :hover {
+    transform: scale(1.2);
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 50px;
+    background-color: #01024c;
+    border-radius: 40px;
+    box-shadow: none;
+    font-size: 20px;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 80vh;
+    background:rgb(119, 185, 226)
+}
+
+.heading{
+    font-size: 60px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.about-contant{
+    padding: 0 60px;
+}
+
+.about-contant h3{
+    font-size: 40px;
+}
+
+.about-contant p{
+    font-size: 30px;
+    margin: 30px 0 40px;
+}
+
+.contact{
+    min-height: 80vh;
+}
+
+.contact h2{
+    margin-bottom: 60px;
+}
+
+.contact form{
+    
+    text-align: center;
+}
+.contact form .input-box input,
+.contact form textarea{
+    width: 100%;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.contact form .input-box input{
+    width: 49%;
+    margin: 30px;
+}
+
+.footer{
+    position:relative;
+    bottom: 0;
+    width: 100%;
+    padding: 30px 0;
+    background-color: #01024c;
+}
+.copyright{
+    color: #fff;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+@media (max-width: 550px) {
+    .menu-bar{
+        display: block;
+    }
+    .nav-bar{
+        display: none;
+    }
+}
